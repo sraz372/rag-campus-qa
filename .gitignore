@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+db/
+*.db
+.env
+data/docs/*.pdf
+data/docs/*.docx
+~$*
+.DS_Store
+.streamlit/

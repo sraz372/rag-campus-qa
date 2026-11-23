@@ -1,0 +1,20 @@
+{"question":"请假两天需要谁审批？","expect_src":"学生手册节选.md"}
+{"question":"因病请假需要提供什么材料？","expect_src":"学生手册节选.md"}
+{"question":"旷课多少学时会给予警告处分？","expect_src":"学生手册节选.md"}
+{"question":"一等奖学金的参评条件是什么？","expect_src":"学生手册节选.md"}
+{"question":"奖学金评定里学业成绩占多少比例？","expect_src":"学生手册节选.md"}
+{"question":"期末不及格什么时候可以补考？","expect_src":"学生手册节选.md"}
+{"question":"考试作弊会有什么后果？","expect_src":"学生手册节选.md"}
+{"question":"宿舍晚上几点熄灯？","expect_src":"学生手册节选.md"}
+{"question":"宿舍可以用电饭锅吗？","expect_src":"学生手册节选.md"}
+{"question":"本专业毕业需要多少学分？","expect_src":"课程大纲-人工智能技术应用.md"}
+{"question":"深度学习与框架应用在第几学期开设？","expect_src":"课程大纲-人工智能技术应用.md"}
+{"question":"顶岗实习在第几学期？要提交什么？","expect_src":"课程大纲-人工智能技术应用.md"}
+{"question":"专业课程怎么考核？","expect_src":"课程大纲-人工智能技术应用.md"}
+{"question":"学校建议考哪些证书？","expect_src":"课程大纲-人工智能技术应用.md"}
+{"question":"AI 应用开发岗位的任职要求是什么？","expect_src":"岗位JD-AI应用开发.md"}
+{"question":"这个岗位的薪资和福利怎么样？","expect_src":"岗位JD-AI应用开发.md"}
+{"question":"面试流程有几轮？","expect_src":"岗位JD-AI应用开发.md"}
+{"question":"今天天气怎么样？","expect_src":"__none__"}
+{"question":"学校食堂几点开门？","expect_src":"__none__"}
+{"question":"Python 3.14 有哪些新特性？","expect_src":"__none__"}
